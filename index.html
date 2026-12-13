@@ -607,7 +607,7 @@ $("ov").onclick=()=>drawer(false);
 $("q").oninput=e=>{ q=e.target.value; if(location.hash!=="#all") location.hash="all"; else renderGrid(); };
 $("sort").onchange=e=>{ sort=e.target.value; renderGrid(); };
 $("slides").addEventListener("scroll",()=>{ const i=Math.round(Math.abs($("slides").scrollLeft)/$("slides").clientWidth); document.querySelectorAll("#dots i").forEach((d,j)=>d.classList.toggle("on",j===i)); });
-setInterval(()=>{ const s=$("slides"); if(!$("vHome").classList.contains("on")||!s.children.length) return; const i=Math.round(Math.abs(s.scrollLeft)/s.clientWidth); const n=(i+1)%s.children.length; s.children[n].scrollIntoView({behavior:"smooth",block:"nearest",inline:"start"}); },5000);
+setInterval(()=>{ const s=$("slides"); if(!$("vHome").classList.contains("on")||!s.children.length) return; const i=Math.round(Math.abs(s.scrollLeft)/s.clientWidth); const n=(i+1)%s.children.length; const r=s.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight) return; const rtl=getComputedStyle(s).direction==="rtl"; s.scrollTo({left:(rtl?-1:1)*n*s.clientWidth,behavior:"smooth"}); },5000);
 window.addEventListener("hashchange",route);
 
 // contacts
