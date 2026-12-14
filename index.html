@@ -564,7 +564,7 @@ function renderCart(){
   <button class="btn k" id="order" style="flex:none">تأكيد الطلب</button>
   <small style="color:var(--muted);text-align:center">الدفع نقداً عند الاستلام · نتصل بيك لتأكيد التوصيل</small>`;
 }
-const TT_EV={ViewContent:"ViewContent",AddToCart:"AddToCart",InitiateCheckout:"InitiateCheckout",Purchase:"CompletePayment"};
+const TT_EV={ViewContent:"ViewContent",AddToCart:"AddToCart",InitiateCheckout:"InitiateCheckout",Purchase:"Purchase"};
 const track=(ev,data,opt)=>{
  try{ if(window.fbq) fbq("track",ev,data,opt||{}); }catch(e){}
  try{ if(window.ttq&&TT_EV[ev]){ let ids=(data.content_ids&&data.content_ids.length)?data.content_ids:Object.keys(cart); ttq.track(TT_EV[ev],{content_id:ids[0]||"",contents:ids.map(id=>({content_id:id,content_type:"product",content_name:(find(id)||{}).name||"",quantity:cart[id]||1,price:+((find(id)||{}).price)||0})),content_type:"product",value:data.value||0,currency:"IQD"},opt&&opt.eventID?{event_id:opt.eventID}:{}); } }catch(e){}
@@ -612,7 +612,7 @@ setInterval(()=>{ const s=$("slides"); if(!$("vHome").classList.contains("on")||
 let lastTouch=0; ["touchstart","wheel","scroll"].forEach(ev=>addEventListener(ev,()=>{lastTouch=Date.now()},{passive:true}));
 window.addEventListener("hashchange",route);
 // تحديث تلقائي: إذا انرفعت نسخة جديدة من الموقع، الصفحة تتحدث وحدها من يرجع الزبون للتطبيق
-const BUILD="1797235576"; let lastChk=0;
+const BUILD="1797236463"; let lastChk=0;
 const chkUpdate=()=>{ if(false||Date.now()-lastChk<60000) return; lastChk=Date.now();
  fetch("/",{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{ const m=t.match(/const BUILD="(\d+)"/); if(m&&m[1]!==BUILD&&!$("drawer").classList.contains("on")) location.reload(); }).catch(()=>{}); };
 document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible") chkUpdate(); });
