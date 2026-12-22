@@ -2,10 +2,10 @@
  {
   "id": "gl-25",
   "model": "GL-25",
-  "name": "لاصقة حماية زجاجية للآيفون ضد السقوط والوهج REMAX GL-25",
+  "name": "لاصقة حماية زجاجية للموبايل ضد السقوط والوهج REMAX GL-25",
   "cat": "misc",
   "price": 15000,
-  "desc": "لاصقة حماية من سلسلة Kinglion (KK9) تحمي شاشة آيفونك من السقوط والضغط على الحواف، وبيها خاصية مضادة للوهج وحماية للعين. متوفرة لموديلات آيفون 15 و16 و17، فاكتب موديل آيفونك ويه العنوان أو دزه بالواتساب حتى نجهزلك القياس الصحيح.",
+  "desc": "لاصقة حماية من سلسلة Kinglion (KK9) تحمي شاشة موبايلك من السقوط والضغط على الحواف، وبيها خاصية مضادة للوهج وحماية للعين. متوفرة لآيفون وسامسونج، اختر موديل موبايلك قبل الطلب.",
   "specs": [
    "الموديل: GL-25",
    "زجاج ليثيوم ألومينوسيليكات",
@@ -13,15 +13,7 @@
    "تتحمل ضغط على الحواف لحد 45 كغم",
    "مضادة للوهج وتحمي العين",
    "وياها أدوات التركيب والتنظيف",
-   "آيفون 15 / 16",
-   "آيفون 15 Plus / 16 Plus",
-   "آيفون 16 Pro / 17",
-   "آيفون 15 Pro",
-   "آيفون 15 Pro Max",
-   "آيفون 16 Pro Max",
-   "آيفون 17 Air",
-   "آيفون 17 Pro",
-   "آيفون 17 Pro Max"
+   "الموديلات المتوفرة: iPhone 18 Pro Max، iPhone 17 Pro Max، iPhone 16 Pro Max، iPhone 15 Pro Max، iPhone 14 Pro Max، iPhone 13 Pro Max، Samsung S26 Ultra، Samsung S25 Ultra، Samsung S24 Ultra"
   ],
   "images": [
    "images/gl-25-1.jpg",
@@ -29,7 +21,18 @@
   ],
   "new": true,
   "qty": null,
-  "video": ""
+  "video": "",
+  "options": [
+   "iPhone 18 Pro Max",
+   "iPhone 17 Pro Max",
+   "iPhone 16 Pro Max",
+   "iPhone 15 Pro Max",
+   "iPhone 14 Pro Max",
+   "iPhone 13 Pro Max",
+   "Samsung S26 Ultra",
+   "Samsung S25 Ultra",
+   "Samsung S24 Ultra"
+  ]
  },
  {
   "id": "rm-709a",
